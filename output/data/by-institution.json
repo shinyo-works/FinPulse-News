@@ -6,6 +6,17 @@
       "url": "https://www.shinkin.co.jp/obishin/news/",
       "items": [
         {
+          "date": "2026-11-30",
+          "title": "2026年度半期ディスクロージャーを公開しました",
+          "url": "https://www.shinkin.co.jp/obishin/company/disclosure/",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-11-30"
+          ]
+        },
+        {
           "date": "2026-11-12",
           "title": "金融機関などをかたる不審メールにご注意ください",
           "url": "https://www.shinkin.co.jp/obishin/pdf/news/2026.11.12-ib_attention_phishingemail-muki.pdf",
@@ -13,6 +24,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16"
           ]
@@ -25,6 +37,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16"
           ]
@@ -37,6 +50,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16"
           ]
@@ -49,6 +63,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16"
           ]
@@ -72,6 +87,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -101,6 +117,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -122,6 +139,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -593,6 +611,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23"
           ]
         },
@@ -604,6 +623,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -618,6 +638,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -635,6 +656,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -674,6 +696,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -691,6 +714,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -708,6 +732,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -725,6 +750,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -925,6 +951,39 @@
       "url": "https://www.hokuyobank.co.jp/announcement/",
       "items": [
         {
+          "date": "2026-11-27",
+          "title": "ローンプラザの年末年始営業のお知らせ",
+          "url": "https://www.hokuyobank.co.jp/announcement/pdf/20261127_077023.pdf",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "title": "コンサルティングプラザの年末年始営業のお知らせ",
+          "url": "https://www.hokuyobank.co.jp/announcement/pdf/20261127_077022.pdf",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "title": "北洋ほけんプラザの年末年始営業のお知らせ",
+          "url": "https://www.hokuyobank.co.jp/announcement/pdf/20261127_077021.pdf",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-11-30"
+          ]
+        },
+        {
           "date": "2026-11-19",
           "title": "ローン返済予定表郵送手数料新設のお知らせ",
           "url": "https://www.hokuyobank.co.jp/announcement/pdf/20261119_077026.pdf",
@@ -932,6 +991,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23"
           ]
         },
@@ -943,6 +1003,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16"
           ]
@@ -955,6 +1016,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09"
@@ -968,6 +1030,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -982,6 +1045,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -999,6 +1063,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -1017,6 +1082,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -1034,6 +1100,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -1054,6 +1121,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -1074,6 +1142,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -1396,6 +1465,61 @@
       "url": "https://www.tokachishinkumi.com/info/",
       "items": [
         {
+          "date": "2026-11-27",
+          "title": "「半期ディスクロージャー」を公開しました",
+          "url": "https://www.tokachishinkumi.com/about/disclosure.html",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "title": "預金金利の引き上げについて",
+          "url": "https://www.tokachishinkumi.com/common/pdf/202611_yokinkinri.pdf",
+          "star": true,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "title": "預金金利の引き上げについて（定期性）",
+          "url": "https://www.tokachishinkumi.com/common/pdf/202611_yokinkinri_teiki.pdf",
+          "star": true,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "title": "短期プライムレートの引き上げについて",
+          "url": "https://www.tokachishinkumi.com/common/pdf/202611_prime.pdf",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "title": "オリコ提携各種ローンWeb申込受付サービスのメンテナンスについて（日程の追加）",
+          "url": "https://www.tokachishinkumi.com/info/info_orico_maintenance_20261124.html",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-11-30"
+          ]
+        },
+        {
           "date": "2026-11-12",
           "title": "オリコ提携各種ローンWeb申込受付サービスのメンテナンスについて（日程の変更）",
           "url": "https://www.tokachishinkumi.com/info/info_orico_maintenance_20261112.html",
@@ -1415,6 +1539,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09"
@@ -1428,6 +1553,7 @@
           "fallback": false,
           "date_inferred": true,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -1467,6 +1593,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -1494,6 +1621,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -1510,6 +1638,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -1526,6 +1655,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -1542,6 +1672,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -1560,6 +1691,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -1579,6 +1711,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -1598,6 +1731,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -1978,6 +2112,17 @@
       "url": "https://www.ja-otofuke.jp/newslist/",
       "items": [
         {
+          "date": "2026-11-26",
+          "title": "営業時間変更のお知らせ",
+          "url": "https://www.ja-otofuke.jp/2023/13284/",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-11-30"
+          ]
+        },
+        {
           "date": "2026-11-06",
           "title": "金利改定のご案内",
           "url": "https://www.ja-otofuke.jp/2023/13262/",
@@ -1985,6 +2130,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09"
@@ -1998,6 +2144,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09"
@@ -2011,6 +2158,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -2025,6 +2173,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -2055,6 +2204,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -2076,6 +2226,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -2329,6 +2480,28 @@
       "url": "https://www.ja-memuro.or.jp/category/finance_info/",
       "items": [
         {
+          "date": "2026-11-27",
+          "title": "2026.11.27重要なお知らせ貯金商品一覧「金利表」を更新しましたNEW",
+          "url": "https://www.ja-memuro.or.jp/important/3653/",
+          "star": true,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-11-30"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "title": "2026.11.25お知らせ貯金金利の改定についてNEW",
+          "url": "https://www.ja-memuro.or.jp/cms/wp-content/uploads/2026/11/貯金金利の改定について2.pdf",
+          "star": true,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-11-30"
+          ]
+        },
+        {
           "date": "2026-11-12",
           "title": "2026.11.12お知らせ組合員・利用者本位の業務運営に関する取組状況およびＫＰＩ実績値の公表について",
           "url": "https://www.ja-memuro.or.jp/cms/wp-content/uploads/2026/11/02_組合員・利用者本位の業務運営に関する取組状況およびＫＰＩ実績値の公表について.pdf",
@@ -2336,6 +2509,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23"
           ]
         },
@@ -2358,6 +2532,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16"
           ]
@@ -2381,6 +2556,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -2767,6 +2943,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09"
@@ -2780,6 +2957,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09"
@@ -2793,6 +2971,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09"
@@ -2806,6 +2985,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09"
@@ -2819,6 +2999,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -2836,6 +3017,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -3073,6 +3255,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -3090,6 +3273,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -3107,6 +3291,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -3157,6 +3342,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
@@ -3175,6 +3361,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-11-30",
             "2026-11-23",
             "2026-11-16",
             "2026-11-09",
