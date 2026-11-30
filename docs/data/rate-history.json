@@ -4992,10 +4992,6 @@
       "history": [
         {
           "rate": 3.375,
-          "observed_on": "2026-11-30"
-        },
-        {
-          "rate": 3.375,
           "observed_on": "2026-11-09"
         },
         {
@@ -5541,5 +5537,5 @@
   ],
   "generated_at": "2026-11-30",
   "is_demo": false,
-  "last_feed_generated_at": "2026-11-30T07:07:47+09:00"
+  "last_feed_generated_at": "2026-11-30T12:44:54+09:00"
 }
