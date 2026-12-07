@@ -4241,8 +4241,8 @@
           "observed_on": "2026-06-22"
         }
       ],
-      "guarantee_note": "公式に記載なし（保証会社を使わず親族の保証人が必要）",
-      "guarantee_status": "unknown"
+      "guarantee_note": "保証会社を使わず保証料なし（配偶者または直系親族の保証人が必要）",
+      "guarantee_status": "included"
     },
     {
       "bank_id": "kitami_shinkin",
@@ -4365,8 +4365,8 @@
           "observed_on": "2026-06-22"
         }
       ],
-      "guarantee_note": "公式に記載なし（保証会社を使わず親族の保証人が必要）",
-      "guarantee_status": "unknown"
+      "guarantee_note": "保証会社を使わず保証料なし（配偶者または直系親族の保証人が必要）",
+      "guarantee_status": "included"
     },
     {
       "bank_id": "kitami_shinkin",
@@ -4489,8 +4489,8 @@
           "observed_on": "2026-06-22"
         }
       ],
-      "guarantee_note": "公式に記載なし（保証会社を使わず親族の保証人が必要）",
-      "guarantee_status": "unknown"
+      "guarantee_note": "保証会社を使わず保証料なし（配偶者または直系親族の保証人が必要）",
+      "guarantee_status": "included"
     },
     {
       "bank_id": "abashiri_shinkin",
@@ -5368,6 +5368,26 @@
       "url": "https://www.jaobihirokawanisi.or.jp/service/bank/rate/",
       "rate_type": "variable",
       "history": [
+        {
+          "rate": 3.375,
+          "observed_on": "2026-12-07"
+        },
+        {
+          "rate": 3.375,
+          "observed_on": "2026-12-01"
+        },
+        {
+          "rate": 3.375,
+          "observed_on": "2026-11-30"
+        },
+        {
+          "rate": 3.375,
+          "observed_on": "2026-11-23"
+        },
+        {
+          "rate": 3.375,
+          "observed_on": "2026-11-16"
+        },
         {
           "rate": 3.375,
           "observed_on": "2026-11-09"
@@ -5947,5 +5967,8 @@
   ],
   "generated_at": "2026-12-07",
   "is_demo": false,
-  "last_feed_generated_at": "2026-12-07T13:41:44+09:00"
+  "last_feed_generated_at": "2026-12-07T13:41:44+09:00",
+  "manual_lock": {
+    "2026-12-07": "JA帯広かわにしの変動金利が11/16から読み取れず空欄だった。公式の金利一覧（令和8年10月1日現在）の変動金利 年3.375%で11/16〜12/7の5回を補完（本人指示）"
+  }
 }
