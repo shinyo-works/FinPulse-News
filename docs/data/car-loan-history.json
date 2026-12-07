@@ -1323,10 +1323,55 @@
         }
       ],
       "guarantee_status": "included"
+    },
+    {
+      "bank_id": "abashiri_shinkin",
+      "bank_name": "網走信用金庫",
+      "product_id": "abashiri_mycar_web",
+      "product_name": "マイカーローンWEB（WEB専用）",
+      "url": "https://www.shinkin.co.jp/abashiri/loan/soukai_kibun.php",
+      "rate_type": "variable",
+      "history": [
+        {
+          "rate": 2.1,
+          "observed_on": "2026-12-07"
+        }
+      ],
+      "guarantee_status": "included"
+    },
+    {
+      "bank_id": "abashiri_shinkin",
+      "bank_name": "網走信用金庫",
+      "product_id": "abashiri_mycar",
+      "product_name": "マイカーローン（取引優遇・最大）",
+      "url": "https://www.shinkin.co.jp/abashiri/_kinri/",
+      "rate_type": "variable",
+      "history": [
+        {
+          "rate": 2.45,
+          "observed_on": "2026-12-07"
+        }
+      ],
+      "guarantee_status": "included"
+    },
+    {
+      "bank_id": "abashiri_shinkin",
+      "bank_name": "網走信用金庫",
+      "product_id": "abashiri_mycar",
+      "product_name": "マイカーローン（取引優遇・最大）",
+      "url": "https://www.shinkin.co.jp/abashiri/_kinri/",
+      "rate_type": "fixed",
+      "history": [
+        {
+          "rate": 2.65,
+          "observed_on": "2026-12-07"
+        }
+      ],
+      "guarantee_status": "included"
     }
   ],
   "generated_at": "2026-12-07",
-  "last_feed_generated_at": "2026-12-07T07:07:01+09:00",
+  "last_feed_generated_at": "2026-12-07T13:41:44+09:00",
   "manual_lock": {
     "2026-11-02": "北洋銀行が11/2朝にマイカーローン金利を改定し、週次の読み取りが旧金利の指示文のため保留された。公式ページの通常プラン最優遇（変動3.45%・固定4.05%）で補完（本人承認）"
   }
