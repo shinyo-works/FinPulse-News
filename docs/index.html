@@ -386,6 +386,16 @@
       text-decoration-color: currentColor;
     }
 
+    /* 公式サイト以外から集める機関の断り書き（例: みずほ銀行は PR TIMES のプレスリリースのみ） */
+    .source-note {
+      display: block;
+      margin-top: 0.2em;
+      color: var(--muted);
+      font-size: 0.72em;
+      font-weight: 400;
+      line-height: 1.4;
+    }
+
     .external-mark {
       margin-left: 0.2em;
       color: var(--muted);
@@ -404,8 +414,10 @@
 
     .count {
       display: inline-flex;
+      flex-shrink: 0;
       align-items: center;
       min-width: 34px;
+      white-space: nowrap;
       justify-content: center;
       padding: 2px 8px;
       color: var(--teal-700);
@@ -1028,11 +1040,21 @@
       return url === "#" ? "" : url;
     }
 
+    // 取得元の断り書き。by-institution.json の source_note（現在の config.json 由来）だけを正とする
+    function institutionSourceNote(name) {
+      const entry = (state.institutionIndex?.institutions || []).find((item) => item.name === name);
+      return typeof entry?.source_note === "string" ? entry.source_note : "";
+    }
+
     function institutionNameHtml(name) {
       const label = escapeHtml(name);
       const url = institutionListUrl(name);
-      if (!url) return label;
-      return `<a class="institution-link" href="${url}" target="_blank" rel="noopener noreferrer" title="${label}のニュース一覧（公式サイト）を新しいタブで開く">${label}<span class="external-mark" aria-hidden="true">↗</span><span class="visually-hidden">（ニュース一覧・新しいタブで開く）</span></a>`;
+      const note = institutionSourceNote(name);
+      const noteHtml = note ? `<span class="source-note">${escapeHtml(note)}</span>` : "";
+      if (!url) return label + noteHtml;
+      // 断り書きのある機関は一覧が公式サイトではない（PR TIMES など）ので、案内文から「公式サイト」を外す
+      const where = note ? "ニュース一覧" : "ニュース一覧（公式サイト）";
+      return `<a class="institution-link" href="${url}" target="_blank" rel="noopener noreferrer" title="${label}の${where}を新しいタブで開く">${label}<span class="external-mark" aria-hidden="true">↗</span><span class="visually-hidden">（ニュース一覧・新しいタブで開く）</span></a>${noteHtml}`;
     }
 
     function collectionFailureNotice(institution) {

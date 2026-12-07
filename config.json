@@ -65,6 +65,16 @@
       ]
     },
     {
+      "name": "みずほ銀行",
+      "url": "https://prtimes.jp/main/html/searchrlp/company_id/72026",
+      "scraper": "prtimes_rdf",
+      "source_note": "PR TIMES のプレスリリースのみ（銀行サイトのお知らせは自動取得できないため）",
+      "include_keywords": ["預金", "手数料", "取扱開始", "提供開始", "口座開設", "プレゼント"],
+      "exclude_rules": [
+        { "keyword": "採用" }
+      ]
+    },
+    {
       "name": "十勝信用組合",
       "url": "https://www.tokachishinkumi.com/info/",
       "include_keywords": ["手数料", "取扱開始", "取り扱い", "提携"],

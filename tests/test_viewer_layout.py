@@ -256,7 +256,7 @@ class ViewerLayoutTest(unittest.TestCase):
         self.assertIn("elements.pageTitle.innerHTML = institutionNameHtml(state.selectedInstitution)", self.html)
 
         functions = []
-        for name in ("escapeHtml", "safeUrl", "institutionListUrl", "institutionNameHtml"):
+        for name in ("escapeHtml", "safeUrl", "institutionListUrl", "institutionSourceNote", "institutionNameHtml"):
             match = re.search(
                 rf"    function {name}\([^\n]*\) \{{[\s\S]*?\n    \}}",
                 self.html,
@@ -269,6 +269,9 @@ class ViewerLayoutTest(unittest.TestCase):
               { name: "帯広信用金庫", url: "https://www.shinkin.co.jp/obishin/news/", items: [] },
               { name: "<b>罠</b>", url: "javascript:alert(1)", items: [] },
               { name: "URLなし", items: [] },
+              { name: "みずほ銀行", url: "https://prtimes.jp/main/html/searchrlp/company_id/72026",
+                source_note: "PR TIMES のみ<script>", items: [] },
+              { name: "断り書きだけ", source_note: "取得元の注記", items: [] },
             ] } };
             """
             + "\n".join(functions)
@@ -278,6 +281,8 @@ class ViewerLayoutTest(unittest.TestCase):
               unsafe: institutionNameHtml("<b>罠</b>"),
               missing: institutionNameHtml("URLなし"),
               unknown: institutionNameHtml("未登録"),
+              noted: institutionNameHtml("みずほ銀行"),
+              noteOnly: institutionNameHtml("断り書きだけ"),
             }));
             """
         )
@@ -295,6 +300,14 @@ class ViewerLayoutTest(unittest.TestCase):
         self.assertEqual("&lt;b&gt;罠&lt;/b&gt;", behavior["unsafe"])
         self.assertEqual("URLなし", behavior["missing"])
         self.assertEqual("未登録", behavior["unknown"])
+        # 取得元の断り書き（2026-12-07 みずほ銀行）: リンクの後ろに出し、HTML は無害化、「公式サイト」とは言わない
+        self.assertTrue(
+            behavior["noted"].endswith('</a><span class="source-note">PR TIMES のみ&lt;script&gt;</span>')
+        )
+        self.assertIn('title="みずほ銀行のニュース一覧を新しいタブで開く"', behavior["noted"])
+        self.assertNotIn("公式サイト", behavior["noted"])
+        self.assertIn("ニュース一覧（公式サイト）", behavior["linked"])
+        self.assertEqual('断り書きだけ<span class="source-note">取得元の注記</span>', behavior["noteOnly"])
 
     def test_url_names_accept_only_defined_views_and_datasets(self):
         """#constructor や ?dataset=__proto__ のような全オブジェクト共通の名前で壊れない。"""
