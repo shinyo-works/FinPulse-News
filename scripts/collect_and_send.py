@@ -4,7 +4,7 @@ GitHub Actions で週次実行される
 
 収集方式:
   - 標準サイト: BeautifulSoup（プログラム解析）
-  - サイト固有の構造: SCRAPERS 登録簿の専用抽出（帯広信金・北洋XML・北海道銀行・JA帯広かわにし・JA木野）
+  - サイト固有の構造: SCRAPERS 登録簿の専用抽出（帯広信金・北洋XML・北海道銀行・JA帯広かわにし・JA木野・みずほ銀行の PR TIMES RSS）
   - Claude API 経路はコードのみ温存・凍結中（use_claude: true は設定検証で拒否する。
     再有効化の条件は CLAUDE.md の設計決定事項を参照）
 """
@@ -32,6 +32,7 @@ except ImportError:  # ローカルにdefusedxml未導入の場合のフォー�
     )
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from email.utils import parsedate_to_datetime
 from urllib.parse import urljoin, urlparse
 
 import requests
@@ -71,6 +72,10 @@ COMMON_KEYWORD_KEYS = (
 )
 MAX_HTML_BYTES = 5 * 1024 * 1024
 MAX_XML_BYTES = 5 * 1024 * 1024
+# 取得元の断り書き（画面とメールで機関名に添える）の上限。長いと見出しが崩れる
+MAX_SOURCE_NOTE_CHARS = 60
+# PR TIMES の企業ページ。会社ごとの RSS（companyrdf.php）はこの会社番号から作る
+PRTIMES_COMPANY_PAGE_RE = re.compile(r"^https://prtimes\.jp/main/html/searchrlp/company_id/(\d{1,10})/?$")
 REQUEST_TIMEOUT = (5, 30)  # 接続待ち・読取無通信の上限（秒）
 # 1 回の応答を読み切るまでの上限（秒）。REQUEST_TIMEOUT は「無通信の時間」しか見ないため、
 # 30 秒未満の間隔で少しずつ返し続けるサイトが 1 つあると、収集全体が 15 分の打ち切りに
@@ -100,6 +105,7 @@ class InstitutionResult:
     status: str = "ok"
     error: str = ""
     url: str = ""  # 機関のニュース一覧ページ（レポートの機関名に添える）
+    source_note: str = ""  # 取得元の断り書き（公式サイト以外から集める機関だけ。config の source_note）
 
 
 def now_jst():
@@ -157,6 +163,16 @@ def validate_config(config):
         scraper = institution.get("scraper", "programmatic")
         if not isinstance(scraper, str) or scraper not in VALID_SCRAPERS:
             raise ValueError(f"{name} の scraper が未対応です: {scraper}")
+        if scraper == "prtimes_rdf" and prtimes_company_id(url) is None:
+            raise ValueError(
+                f"{name} の url は PR TIMES の企業ページ"
+                "（https://prtimes.jp/main/html/searchrlp/company_id/<数字>）にしてください。"
+            )
+        source_note = institution.get("source_note", "")
+        if not isinstance(source_note, str) or len(source_note) > MAX_SOURCE_NOTE_CHARS or "\n" in source_note:
+            raise ValueError(
+                f"{name} の source_note は改行を含まない{MAX_SOURCE_NOTE_CHARS}文字以内の文字列にしてください。"
+            )
         if not isinstance(institution.get("use_claude", False), bool):
             raise ValueError(f"{name} の use_claude は真偽値にしてください。")
         if institution.get("use_claude"):
@@ -495,6 +511,9 @@ def validate_institution_index(document):
             raise ValueError(f"{prefix}.name が空または重複しています。")
         seen_names.add(name)
         validate_optional_http_url(institution.get("url"), f"{prefix}.url")
+        source_note = institution.get("source_note", "")
+        if not isinstance(source_note, str) or len(source_note) > MAX_SOURCE_NOTE_CHARS:
+            raise ValueError(f"{prefix}.source_note が不正です。")
         items = institution.get("items")
         if not isinstance(items, list):
             raise ValueError(f"{prefix}.items は配列にしてください。")
@@ -844,6 +863,96 @@ def scrape_hokuyo_xml(base_url):
     return items
 
 
+def prtimes_company_id(url):
+    """PR TIMES の企業ページの URL から会社番号を返す。形が違えば None。"""
+    match = PRTIMES_COMPANY_PAGE_RE.match(url) if isinstance(url, str) else None
+    return match.group(1) if match else None
+
+
+def _xml_local_name(tag):
+    return tag.rsplit("}", 1)[-1] if isinstance(tag, str) else ""
+
+
+def _xml_child_text(element, local_name):
+    for child in element:
+        if _xml_local_name(child.tag) == local_name:
+            return (child.text or "").strip()
+    return ""
+
+
+def _feed_item_date(raw):
+    """RSS 1.0 の dc:date（ISO 8601）か RSS 2.0 の pubDate（RFC 822）を JST の YYYY-MM-DD にする。"""
+    if not raw:
+        return ""
+    try:
+        parsed = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+    except ValueError:
+        try:
+            parsed = parsedate_to_datetime(raw)
+        except (TypeError, ValueError, IndexError):
+            return ""
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=JST)
+    return parsed.astimezone(JST).strftime("%Y-%m-%d")
+
+
+def scrape_prtimes_rdf(company_page_url):
+    """PR TIMES の会社別 RSS（companyrdf.php）からプレスリリースを読む。
+
+    みずほ銀行は自社サイトが自動取得を 403 で拒否する（robots.txt も含む。手元と Actions の両方で
+    確認 2026-12-07）。拒否をすり抜けず、PR TIMES が公式に配る会社別 RSS（robots.txt で許可）を使う。
+    拾えるのはプレスリリースだけで、手数料・規定などのお知らせは含まれない（config の source_note で断る）。
+    """
+    company_id = prtimes_company_id(company_page_url)
+    if company_id is None:
+        raise ExtractionError("PR TIMES の企業ページの URL から会社番号を読めませんでした。")
+    feed_url = f"https://prtimes.jp/companyrdf.php?company_id={company_id}"
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+    try:
+        content = fetch_limited(
+            feed_url,
+            headers=headers,
+            max_bytes=MAX_XML_BYTES,
+            allowed_content_types={
+                "application/xml",
+                "application/rdf+xml",
+                "application/rss+xml",
+                "text/xml",
+            },
+        )
+        root = ET.fromstring(content)
+    except Exception as e:
+        print(f"  RSS取得失敗 ({feed_url}): {e}")
+        if isinstance(e, FetchError):
+            raise
+        raise FetchError(f"PR TIMES の RSS を取得・解析できませんでした: {feed_url}") from e
+    items = []
+    seen = set()
+    for element in root.iter():
+        if _xml_local_name(element.tag) != "item":
+            continue
+        title = " ".join(_xml_child_text(element, "title").split())
+        if not title:
+            continue
+        url = _xml_child_text(element, "link")
+        date = _feed_item_date(_xml_child_text(element, "date") or _xml_child_text(element, "pubDate"))
+        key = (title, url)
+        if key in seen:
+            continue
+        seen.add(key)
+        items.append({"date": date, "title": title, "url": url})
+    if not items:
+        raise ExtractionError("PR TIMES の RSS からプレスリリースを1件も読めませんでした。")
+    # RSS は配信の予約順などで日付が前後する（9/29 が 9/18 の後ろに来た）。新しい順にそろえる
+    items.sort(key=lambda item: item["date"], reverse=True)
+    return items
+
+
+def _scrape_prtimes_institution(institution, url):
+    del institution
+    return scrape_prtimes_rdf(url)
+
+
 def _scrape_programmatic_institution(institution, url):
     html = fetch_page(url, encoding=institution.get("encoding"))
     items = scrape_news_programmatic(html, url)
@@ -890,7 +999,10 @@ SCRAPERS = {
     "ja_kino": _scrape_ja_kino_institution,
     "hokkaidobank_info": _scrape_hokkaidobank_institution,
     "obishin_news": _scrape_obishin_institution,
+    "prtimes_rdf": _scrape_prtimes_institution,
 }
+# レポートの「収集: 〇〇」に出す方式名。載っていない方式は「プログラム」
+SCRAPER_METHOD_LABELS = {"hokuyo_xml": "XML", "prtimes_rdf": "RSS（PR TIMES）"}
 VALID_SCRAPERS = set(SCRAPERS)
 
 
@@ -1119,6 +1231,9 @@ def format_report(results, today, lookback_days):
             # （多くのメールソフトが自動でリンクにする）。見出し行は backfill の解析対象なので変えない。
             lines.append(f"ニュース一覧: {result.url}")
             lines.append("")
+        if result.source_note:
+            lines.append(f"取得元: {result.source_note}")
+            lines.append("")
         if result.status in FAILED_STATUSES:
             failed_count += 1
             lines.append(f"> ⚠️ 収集失敗: {result.error or '原因を確認してください。'}")
@@ -1265,6 +1380,7 @@ def build_institution_index(
     today=None,
     institution_order=None,
     institution_urls=None,
+    institution_notes=None,
 ):
     """全日付のJSONを読み、通過記事を機関別に重複なくまとめる。
     window_months を指定すると、その月数より古いレポートを集約から除外する。
@@ -1329,6 +1445,9 @@ def build_institution_index(
         url = (institution_urls or {}).get(name)
         if url:
             entry["url"] = url
+        note = (institution_notes or {}).get(name)
+        if note:
+            entry["source_note"] = note
         entry["items"] = items
         result.append(entry)
 
@@ -1345,6 +1464,7 @@ def write_json_viewer_data(
     data_dir="output/data",
     institution_order=None,
     institution_urls=None,
+    institution_notes=None,
 ):
     """三点セットを一時領域で全検証し、成功後だけ正本へ反映する。"""
     data_path = Path(data_dir)
@@ -1389,6 +1509,7 @@ def write_json_viewer_data(
             staging_path,
             institution_order=institution_order,
             institution_urls=institution_urls,
+            institution_notes=institution_notes,
         )
         validate_institution_index(institution_index)
         staged_institution_path = staging_path / "by-institution.json"
@@ -1447,7 +1568,8 @@ def collect_institution(institution, lookback_days, star_keywords, claude_client
     url = institution["url"]
     use_claude = institution.get("use_claude", False)
     scraper = institution.get("scraper", "programmatic")
-    method = "Claude API" if use_claude else ("XML" if scraper == "hokuyo_xml" else "プログラム")
+    method = "Claude API" if use_claude else SCRAPER_METHOD_LABELS.get(scraper, "プログラム")
+    source_note = institution.get("source_note", "")
     print(f"\n--- {name}（{method}）")
 
     try:
@@ -1484,6 +1606,7 @@ def collect_institution(institution, lookback_days, star_keywords, claude_client
             status="fetch_failed",
             error="ページまたはXMLを取得できませんでした。",
             url=url,
+            source_note=source_note,
         ), claude_client
     except ExtractionError as exc:
         print(f"  抽出失敗: {exc}")
@@ -1495,6 +1618,7 @@ def collect_institution(institution, lookback_days, star_keywords, claude_client
             status="extract_failed",
             error="記事一覧を抽出できませんでした。",
             url=url,
+            source_note=source_note,
         ), claude_client
     except Exception as exc:
         print(f"  解析失敗 ({name}): {type(exc).__name__}: {exc}")
@@ -1506,12 +1630,25 @@ def collect_institution(institution, lookback_days, star_keywords, claude_client
             status="parse_failed",
             error="取得内容を解析できませんでした。",
             url=url,
+            source_note=source_note,
         ), claude_client
 
     status = "empty" if not items else "ok"
     print(f"  取得: {len(items)}件")
     print(f"  通過: {len(passed)}件 / 除外: {len(excluded)}件")
-    return InstitutionResult(name, passed, excluded, method, status=status, url=url), claude_client
+    return (
+        InstitutionResult(name, passed, excluded, method, status=status, url=url, source_note=source_note),
+        claude_client,
+    )
+
+
+def institution_source_notes(config):
+    """機関名→取得元の断り書き（ある機関だけ）。URL と同じく現在の config.json を正とする。"""
+    return {
+        institution["name"]: institution["source_note"]
+        for institution in config.get("institutions", [])
+        if institution.get("source_note")
+    }
 
 
 def institution_list_urls(config):
@@ -1531,6 +1668,7 @@ def run_collection(config, today):
         for institution in config.get("institutions", [])
     ]
     institution_urls = institution_list_urls(config)
+    institution_notes = institution_source_notes(config)
 
     print(f"=== 金融機関新着情報収集 ({today} / 過去{lookback_days}日) ===")
     viewer_ready_marker_path().unlink(missing_ok=True)
@@ -1562,6 +1700,7 @@ def run_collection(config, today):
             lookback_days,
             institution_order=institution_order,
             institution_urls=institution_urls,
+            institution_notes=institution_notes,
         )
         viewer_json_ok = True
         print("ヴューアー用JSON保存: output/data/")
