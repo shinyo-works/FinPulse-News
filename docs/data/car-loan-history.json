@@ -790,6 +790,51 @@
       ]
     },
     {
+      "bank_id": "abashiri_shinkin",
+      "bank_name": "網走信用金庫",
+      "product_id": "abashiri_mycar_web",
+      "product_name": "マイカーローンWEB（WEB専用）",
+      "url": "https://www.shinkin.co.jp/abashiri/loan/soukai_kibun.php",
+      "rate_type": "variable",
+      "history": [
+        {
+          "rate": 2.1,
+          "observed_on": "2026-12-07"
+        }
+      ],
+      "guarantee_status": "included"
+    },
+    {
+      "bank_id": "abashiri_shinkin",
+      "bank_name": "網走信用金庫",
+      "product_id": "abashiri_mycar",
+      "product_name": "マイカーローン（取引優遇・最大）",
+      "url": "https://www.shinkin.co.jp/abashiri/_kinri/",
+      "rate_type": "variable",
+      "history": [
+        {
+          "rate": 2.45,
+          "observed_on": "2026-12-07"
+        }
+      ],
+      "guarantee_status": "included"
+    },
+    {
+      "bank_id": "abashiri_shinkin",
+      "bank_name": "網走信用金庫",
+      "product_id": "abashiri_mycar",
+      "product_name": "マイカーローン（取引優遇・最大）",
+      "url": "https://www.shinkin.co.jp/abashiri/_kinri/",
+      "rate_type": "fixed",
+      "history": [
+        {
+          "rate": 2.65,
+          "observed_on": "2026-12-07"
+        }
+      ],
+      "guarantee_status": "included"
+    },
+    {
       "bank_id": "hokkaido_rokin",
       "bank_name": "北海道労働金庫",
       "product_id": "rokin_todoroki",
@@ -1320,51 +1365,6 @@
         {
           "rate": 2.95,
           "observed_on": "2026-11-09"
-        }
-      ],
-      "guarantee_status": "included"
-    },
-    {
-      "bank_id": "abashiri_shinkin",
-      "bank_name": "網走信用金庫",
-      "product_id": "abashiri_mycar_web",
-      "product_name": "マイカーローンWEB（WEB専用）",
-      "url": "https://www.shinkin.co.jp/abashiri/loan/soukai_kibun.php",
-      "rate_type": "variable",
-      "history": [
-        {
-          "rate": 2.1,
-          "observed_on": "2026-12-07"
-        }
-      ],
-      "guarantee_status": "included"
-    },
-    {
-      "bank_id": "abashiri_shinkin",
-      "bank_name": "網走信用金庫",
-      "product_id": "abashiri_mycar",
-      "product_name": "マイカーローン（取引優遇・最大）",
-      "url": "https://www.shinkin.co.jp/abashiri/_kinri/",
-      "rate_type": "variable",
-      "history": [
-        {
-          "rate": 2.45,
-          "observed_on": "2026-12-07"
-        }
-      ],
-      "guarantee_status": "included"
-    },
-    {
-      "bank_id": "abashiri_shinkin",
-      "bank_name": "網走信用金庫",
-      "product_id": "abashiri_mycar",
-      "product_name": "マイカーローン（取引優遇・最大）",
-      "url": "https://www.shinkin.co.jp/abashiri/_kinri/",
-      "rate_type": "fixed",
-      "history": [
-        {
-          "rate": 2.65,
-          "observed_on": "2026-12-07"
         }
       ],
       "guarantee_status": "included"
