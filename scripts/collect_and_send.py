@@ -168,8 +168,7 @@ def validate_config(config):
                 f"{name} の url は PR TIMES の企業ページ"
                 "（https://prtimes.jp/main/html/searchrlp/company_id/<数字>）にしてください。"
             )
-        source_note = institution.get("source_note", "")
-        if not isinstance(source_note, str) or len(source_note) > MAX_SOURCE_NOTE_CHARS or "\n" in source_note:
+        if not is_valid_source_note(institution.get("source_note", "")):
             raise ValueError(
                 f"{name} の source_note は改行を含まない{MAX_SOURCE_NOTE_CHARS}文字以内の文字列にしてください。"
             )
@@ -511,8 +510,7 @@ def validate_institution_index(document):
             raise ValueError(f"{prefix}.name が空または重複しています。")
         seen_names.add(name)
         validate_optional_http_url(institution.get("url"), f"{prefix}.url")
-        source_note = institution.get("source_note", "")
-        if not isinstance(source_note, str) or len(source_note) > MAX_SOURCE_NOTE_CHARS:
+        if not is_valid_source_note(institution.get("source_note", "")):
             raise ValueError(f"{prefix}.source_note が不正です。")
         items = institution.get("items")
         if not isinstance(items, list):
@@ -863,9 +861,24 @@ def scrape_hokuyo_xml(base_url):
     return items
 
 
+def is_valid_source_note(note):
+    """取得元の断り書きは、改行（CR・LF とも）を含まない MAX_SOURCE_NOTE_CHARS 文字以内の文字列。
+
+    設定（validate_config）と公開 JSON（validate_institution_index）の両方がこの判定を使う。
+    メールでは 1 行として差し込むので、どちらの改行も通さない。省略・空文字は「断り書きなし」で可。
+    """
+    return (
+        isinstance(note, str)
+        and len(note) <= MAX_SOURCE_NOTE_CHARS
+        and "\n" not in note
+        and "\r" not in note
+    )
+
+
 def prtimes_company_id(url):
     """PR TIMES の企業ページの URL から会社番号を返す。形が違えば None。"""
-    match = PRTIMES_COMPANY_PAGE_RE.match(url) if isinstance(url, str) else None
+    # fullmatch: 末尾の改行つきの URL も企業ページとして通さない（re の $ は末尾の改行の前でも一致する）
+    match = PRTIMES_COMPANY_PAGE_RE.fullmatch(url) if isinstance(url, str) else None
     return match.group(1) if match else None
 
 
@@ -893,7 +906,11 @@ def _feed_item_date(raw):
             return ""
     if parsed.tzinfo is None:
         parsed = parsed.replace(tzinfo=JST)
-    return parsed.astimezone(JST).strftime("%Y-%m-%d")
+    try:
+        return parsed.astimezone(JST).strftime("%Y-%m-%d")
+    except (OverflowError, ValueError):
+        # 9999-12-31T23:59:59Z のような範囲の端の日付。機関全体を失敗にせず、この記事の日付だけ空欄にする
+        return ""
 
 
 def scrape_prtimes_rdf(company_page_url):
@@ -907,6 +924,8 @@ def scrape_prtimes_rdf(company_page_url):
     if company_id is None:
         raise ExtractionError("PR TIMES の企業ページの URL から会社番号を読めませんでした。")
     feed_url = f"https://prtimes.jp/companyrdf.php?company_id={company_id}"
+    # 名乗りは他の取得先と同じ形のまま（2026-12-07 本人決定）。PR TIMES は robots.txt で巡回を許可し、
+    # この RSS を公式に配っているので、拒否の回避には当たらない（CLAUDE.md のみずほ銀行の項）
     headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
     try:
         content = fetch_limited(
@@ -1003,6 +1022,13 @@ SCRAPERS = {
 }
 # レポートの「収集: 〇〇」に出す方式名。載っていない方式は「プログラム」
 SCRAPER_METHOD_LABELS = {"hokuyo_xml": "XML", "prtimes_rdf": "RSS（PR TIMES）"}
+
+
+def method_label(institution):
+    """機関の収集方式名。週次の収集と backfill_json の補完が同じ判定を使う。"""
+    if institution.get("use_claude"):
+        return "Claude API"
+    return SCRAPER_METHOD_LABELS.get(institution.get("scraper", "programmatic"), "プログラム")
 VALID_SCRAPERS = set(SCRAPERS)
 
 
@@ -1568,7 +1594,7 @@ def collect_institution(institution, lookback_days, star_keywords, claude_client
     url = institution["url"]
     use_claude = institution.get("use_claude", False)
     scraper = institution.get("scraper", "programmatic")
-    method = "Claude API" if use_claude else SCRAPER_METHOD_LABELS.get(scraper, "プログラム")
+    method = method_label(institution)
     source_note = institution.get("source_note", "")
     print(f"\n--- {name}（{method}）")
 

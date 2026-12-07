@@ -19,6 +19,7 @@ from collect_and_send import (
     build_institution_index,
     clean_report_title,
     list_report_dates,
+    method_label,
     order_institutions,
 )
 
@@ -152,25 +153,26 @@ def write_json(path, data):
     )
 
 
+def method_by_name_from_config(config):
+    """機関名→収集方式名。見出しに方式が無い古いレポートの補完に使う（判定は本体の method_label）。"""
+    return {
+        institution["name"]: method_label(institution)
+        for institution in config.get("institutions", [])
+    }
+
+
 def main():
     output_dir = REPOSITORY_ROOT / "output"
     data_dir = output_dir / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
 
+    # 方式名と表示順しか使わないので normalize_config（共通語の合成）は通さない（2026-12-07 本人決定）
     config = json.loads((REPOSITORY_ROOT / "config.json").read_text(encoding="utf-8"))
     institution_order = [
         institution["name"]
         for institution in config.get("institutions", [])
     ]
-    method_by_name = {}
-    for institution in config.get("institutions", []):
-        if institution.get("use_claude"):
-            method = "Claude API"
-        elif institution.get("scraper") == "hokuyo_xml":
-            method = "XML"
-        else:
-            method = "プログラム"
-        method_by_name[institution["name"]] = method
+    method_by_name = method_by_name_from_config(config)
 
     report_paths = sorted(
         (path for path in output_dir.glob("*.md") if REPORT_FILE_PATTERN.fullmatch(path.name)),
