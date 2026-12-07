@@ -4493,6 +4493,36 @@
       "guarantee_status": "unknown"
     },
     {
+      "bank_id": "abashiri_shinkin",
+      "bank_name": "網走信用金庫",
+      "product_id": "abashiri_tokubetsu",
+      "product_name": "特別金利住宅ローン「住まいる＆スマイル」",
+      "url": "https://www.shinkin.co.jp/abashiri/loan/sumairu_smile.php",
+      "rate_type": "fixed_5y",
+      "history": [
+        {
+          "rate": 1.85,
+          "observed_on": "2026-12-07"
+        }
+      ],
+      "guarantee_status": "included"
+    },
+    {
+      "bank_id": "abashiri_shinkin",
+      "bank_name": "網走信用金庫",
+      "product_id": "abashiri_tokubetsu",
+      "product_name": "特別金利住宅ローン「住まいる＆スマイル」",
+      "url": "https://www.shinkin.co.jp/abashiri/loan/sumairu_smile.php",
+      "rate_type": "fixed_10y",
+      "history": [
+        {
+          "rate": 2.1,
+          "observed_on": "2026-12-07"
+        }
+      ],
+      "guarantee_status": "included"
+    },
+    {
       "bank_id": "hokkaido_rokin",
       "bank_name": "北海道労働金庫",
       "product_id": "rokin_jutaku",
@@ -5911,36 +5941,6 @@
       ],
       "guarantee_note": "ろうきん会員は無料。会員以外は別途（一括前払い 年0.10〜0.16% 相当 または 金利+0.16〜0.22%）",
       "guarantee_status": "conditional"
-    },
-    {
-      "bank_id": "abashiri_shinkin",
-      "bank_name": "網走信用金庫",
-      "product_id": "abashiri_tokubetsu",
-      "product_name": "特別金利住宅ローン「住まいる＆スマイル」",
-      "url": "https://www.shinkin.co.jp/abashiri/loan/sumairu_smile.php",
-      "rate_type": "fixed_5y",
-      "history": [
-        {
-          "rate": 1.85,
-          "observed_on": "2026-12-07"
-        }
-      ],
-      "guarantee_status": "included"
-    },
-    {
-      "bank_id": "abashiri_shinkin",
-      "bank_name": "網走信用金庫",
-      "product_id": "abashiri_tokubetsu",
-      "product_name": "特別金利住宅ローン「住まいる＆スマイル」",
-      "url": "https://www.shinkin.co.jp/abashiri/loan/sumairu_smile.php",
-      "rate_type": "fixed_10y",
-      "history": [
-        {
-          "rate": 2.1,
-          "observed_on": "2026-12-07"
-        }
-      ],
-      "guarantee_status": "included"
     }
   ],
   "generated_at": "2026-12-07",
