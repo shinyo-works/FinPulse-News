@@ -697,6 +697,120 @@ def scrape_obishin_news(html, base_url):
     return items
 
 
+def _shinkin_item(date_text, link, base_url):
+    """信金サイト共通: 日付の文字列と記事リンクから1件を作る。使えないリンクは None。"""
+    title = link.get_text(" ", strip=True)
+    href = link.get("href", "").strip()
+    if not title or not href or href.startswith(("#", "javascript", "mailto", "tel")):
+        return None
+    return {
+        "date": extract_date_from_text(date_text),
+        "title": title,
+        "url": urljoin(base_url, href),
+        "date_inferred": False,
+    }
+
+
+def _finish_shinkin_items(items, name):
+    """重なった記事（同じ日付と記事名）を1件にし、記事・日付が1件も無ければ失敗にする。
+    URL では比べない。網走信金は同じ記事を2つのタブに載せ、タブごとに別の住所で指す
+    （「外部サイトへのリンクについて」が両方のタブにあった）。"""
+    unique = []
+    seen = set()
+    for item in items:
+        key = (item["date"], item["title"])
+        if key not in seen:
+            seen.add(key)
+            unique.append(item)
+    if not unique:
+        raise ExtractionError(f"{name}のお知らせ記事を抽出できませんでした。")
+    if not any(item["date"] for item in unique):
+        raise ExtractionError(f"{name}のお知らせ記事から日付を抽出できませんでした。")
+    return unique
+
+
+# 北見信金の「過去の情報」ページ（トップページから見た住所）。トップの新着欄は最新7件だけで、
+# それより古い記事はこちらにしか無い（2026-12-09 確認: 新着欄 10/19〜12/1・過去の情報 9/14 以前）。
+KITAMI_BACKNUMBER_PATH = "topics/backnumber.html"
+
+
+def _dt_dd_items(rows, base_url):
+    """北見信金: <dt>日付</dt><dd><a>記事名</a></dd> の組を読む。"""
+    items = []
+    for head in rows:
+        body = head.find_next_sibling(["dt", "dd"])
+        link = body.find("a", href=True) if body is not None and body.name == "dd" else None
+        if link is None:
+            continue
+        item = _shinkin_item(head.get_text(" ", strip=True), link, base_url)
+        if item:
+            items.append(item)
+    return items
+
+
+def scrape_kitami_news(top_html, top_url, backnumber_html, backnumber_url):
+    """北見信用金庫のトップの新着欄と「過去の情報」から記事を抽出する。
+    日付と記事名が別の要素（dt と dd）にあり、汎用抽出は近くにある最初の日付を全記事に
+    当ててしまう（トップの7件がすべて12/1、過去の90件がすべて9/14になった）。"""
+    top_rows = BeautifulSoup(top_html, "html.parser").select("#top_whatsnew dt")
+    if not top_rows:
+        raise ExtractionError("北見信用金庫のトップページに新着情報欄が見つかりませんでした。")
+    back_rows = BeautifulSoup(backnumber_html, "html.parser").select("dl.togglelist > dt")
+    if not back_rows:
+        raise ExtractionError("北見信用金庫の過去の情報の一覧が見つかりませんでした。")
+    items = _dt_dd_items(top_rows, top_url) + _dt_dd_items(back_rows, backnumber_url)
+    return _finish_shinkin_items(items, "北見信用金庫")
+
+
+# 釧路信金のお知らせ一覧（news.html）は、一覧の中身をこの部品ファイルから差し込んで表示する。
+KUSHIRO_FRAGMENT_PATH = "_news/history.html"
+
+
+def scrape_kushiro_news(fragment_html, page_url):
+    """釧路信用金庫のお知らせ一覧の部品ファイルから記事を抽出する。
+    部品の中のリンクは表示用ページ（news.html）から見た住所で書かれているため、page_url を
+    基準に組み立てる。部品ファイルの住所を基準にすると開けないページ（404）を指す。"""
+    boxes = BeautifulSoup(fragment_html, "html.parser").select("div.newsbox")
+    if not boxes:
+        raise ExtractionError("釧路信用金庫のお知らせ一覧が見つかりませんでした。")
+    items = []
+    for box in boxes:
+        date_element = box.select_one(".data")
+        link = box.select_one(".ntxt a[href]")
+        if date_element is None or link is None:
+            continue
+        item = _shinkin_item(date_element.get_text(" ", strip=True), link, page_url)
+        if item:
+            items.append(item)
+    return _finish_shinkin_items(items, "釧路信用金庫")
+
+
+# 網走信金のお知らせはタブ別のページに分かれる。設定の url（「お知らせ」タブ）に加えて読むタブ。
+# 「重要なお知らせ」にだけ載る記事（ATM の休止など）があるため両方を読む（2026-12-09 本人決定 3a）。
+# 「取り組み」（セミナー・景況調査）と「ご注意ください」（詐欺の注意喚起）は読まない。
+ABASHIRI_EXTRA_TAB_PATHS = ("../_news-1/history.html",)
+
+
+def scrape_abashiri_news(pages):
+    """網走信用金庫のタブ別のお知らせ一覧（(html, url) の並び）から記事を抽出する。
+    汎用抽出ではタブやメニューのリンク（「法人・事業主のお客さま」など）が日付なしの
+    記事として混ざった。"""
+    items = []
+    for html, url in pages:
+        lists = BeautifulSoup(html, "html.parser").select("ul.news-list")
+        if not lists:
+            raise ExtractionError(f"網走信用金庫のお知らせ一覧が見つかりませんでした: {url}")
+        for row in (li for news_list in lists for li in news_list.find_all("li", recursive=False)):
+            date_element = row.select_one(".date")
+            link = row.select_one(".txt a[href]")
+            if date_element is None or link is None:
+                continue
+            item = _shinkin_item(date_element.get_text(" ", strip=True), link, url)
+            if item:
+                items.append(item)
+    return _finish_shinkin_items(items, "網走信用金庫")
+
+
 # 北海道銀行トップページの「お知らせ」欄の「ALL」タブに並ぶ区分。
 # お知らせ一覧（/info/）は同じ区分をタブで分けて載せており、ここから ALL と同じ範囲を読む。
 # トップページの ALL は最新5件しか出ないため、週次の取りこぼしを避けて一覧側を使う。
@@ -1009,6 +1123,24 @@ def _scrape_hokkaidobank_institution(institution, url):
     return scrape_hokkaidobank_info(html, url)
 
 
+def _scrape_kitami_institution(institution, url):
+    backnumber_url = urljoin(url, KITAMI_BACKNUMBER_PATH)
+    encoding = institution.get("encoding")
+    return scrape_kitami_news(
+        fetch_page(url, encoding=encoding), url, fetch_page(backnumber_url, encoding=encoding), backnumber_url
+    )
+
+
+def _scrape_kushiro_institution(institution, url):
+    html = fetch_page(urljoin(url, KUSHIRO_FRAGMENT_PATH), encoding=institution.get("encoding"))
+    return scrape_kushiro_news(html, url)
+
+
+def _scrape_abashiri_institution(institution, url):
+    urls = [url, *(urljoin(url, path) for path in ABASHIRI_EXTRA_TAB_PATHS)]
+    return scrape_abashiri_news([(fetch_page(page, encoding=institution.get("encoding")), page) for page in urls])
+
+
 # スクレイパーの登録簿。設定検証（VALID_SCRAPERS）とディスパッチが自動で揃うよう、
 # 新方式を追加する場合はこの辞書へ1エントリ足すだけにする。
 SCRAPERS = {
@@ -1019,6 +1151,9 @@ SCRAPERS = {
     "hokkaidobank_info": _scrape_hokkaidobank_institution,
     "obishin_news": _scrape_obishin_institution,
     "prtimes_rdf": _scrape_prtimes_institution,
+    "kushiro_news": _scrape_kushiro_institution,
+    "kitami_news": _scrape_kitami_institution,
+    "abashiri_news": _scrape_abashiri_institution,
 }
 # レポートの「収集: 〇〇」に出す方式名。載っていない方式は「プログラム」
 SCRAPER_METHOD_LABELS = {"hokuyo_xml": "XML", "prtimes_rdf": "RSS（PR TIMES）"}
