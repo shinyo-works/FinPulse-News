@@ -8,6 +8,7 @@
 """
 
 import json
+import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -182,9 +183,40 @@ class AbashiriNewsTest(unittest.TestCase):
             collector.SCRAPERS["abashiri_news"]({"name": "網走信用金庫"}, ABASHIRI_URL)
         self.assertEqual([ABASHIRI_URL, ABASHIRI_IMPORTANT_URL], [call.args[0] for call in fetch.call_args_list])
 
-    def test_a_tab_without_the_list_is_extraction_failure(self):
-        with self.assertRaisesRegex(collector.ExtractionError, "_news-1"):
-            collector.scrape_abashiri_news([(ABASHIRI_NEWS_HTML, ABASHIRI_URL), (MAINTENANCE_HTML, ABASHIRI_IMPORTANT_URL)])
+    def test_extra_tab_without_the_list_keeps_the_news_tab(self):
+        # 「重要なお知らせ」が空になって一覧の要素ごと消えても、お知らせタブの記事は捨てない（2026-12-20 のレビュー）
+        items = collector.scrape_abashiri_news([(ABASHIRI_NEWS_HTML, ABASHIRI_URL), (MAINTENANCE_HTML, ABASHIRI_IMPORTANT_URL)])
+        self.assertEqual(
+            ["預金金利の引き上げについて", "「2026年9月期情報開示誌」を掲載いたしました",
+             "当金庫ホームページに掲載している外部サイトへのリンクについて"],
+            [item["title"] for item in items],
+        )
+
+    def test_news_tab_without_the_list_is_extraction_failure(self):
+        with self.assertRaisesRegex(collector.ExtractionError, "_news/history"):
+            collector.scrape_abashiri_news([(MAINTENANCE_HTML, ABASHIRI_URL), (ABASHIRI_IMPORTANT_HTML, ABASHIRI_IMPORTANT_URL)])
+
+    def test_same_article_under_another_tab_url_stays_one_in_the_institution_index(self):
+        # 週によって両タブのどちらの住所を拾っても、機関別の一覧では 1 件のまま（2026-12-20 のレビュー）
+        def result(url):
+            return collector.InstitutionResult(
+                "網走信用金庫",
+                [{"date": "2026-12-08", "title": "預金金利の引き上げについて", "url": url}],
+                [],
+                "プログラム",
+            )
+        with tempfile.TemporaryDirectory() as directory:
+            data_dir = Path(directory) / "output" / "data"
+            collector.write_json_viewer_data(
+                [result("https://www.shinkin.co.jp/abashiri/_news/contents/21391/a.pdf")], "2026-12-08", 30, data_dir=data_dir)
+            collector.write_json_viewer_data(
+                [result("https://www.shinkin.co.jp/abashiri/_news-1/contents/21392/a.pdf")], "2026-12-14", 30, data_dir=data_dir)
+            index = json.loads((data_dir / "by-institution.json").read_text(encoding="utf-8"))
+        items = index["institutions"][0]["items"]
+        self.assertEqual(1, len(items))
+        self.assertEqual(["2026-12-08", "2026-12-14"], sorted(items[0]["reports"]))
+        # 新しい回の住所を案内する（ドメインの移転などで古い住所が開けなくなるため）
+        self.assertEqual("https://www.shinkin.co.jp/abashiri/_news-1/contents/21392/a.pdf", items[0]["url"])
 
     def test_list_without_dates_is_extraction_failure(self):
         html = _abashiri_page("お知らせ", _abashiri_row("近日", "contents/1.pdf", "日付の無い記事"))
@@ -243,6 +275,12 @@ class ShinkinConfigTest(unittest.TestCase):
         ]:
             with self.subTest(name=name, title=title):
                 self.assertEqual("通過", self.judge(name, title))
+
+    def test_genkyou_is_not_a_priority_word_for_other_institutions(self):
+        # 「現況」は 4 信金の通過語だけ。共通の優先語にすると、他の機関の除外ルールを飛び越えた（2026-12-20 のレビュー）
+        self.assertNotIn("現況", self.config["common_priority_keywords"])
+        self.assertEqual("除外（障害）", self.judge("北海道銀行", "システム障害の現況について"))
+        self.assertTrue(self.judge("JA木野", "年金受給者現況届の提出について").startswith("除外"))
 
     def test_unrelated_news_stays_excluded(self):
         cases = [
