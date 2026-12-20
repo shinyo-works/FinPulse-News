@@ -13,6 +13,7 @@
     "fixed_10y": "固定10年"
   },
   "observation_dates": [
+    "2026-12-21",
     "2026-12-14",
     "2026-12-07",
     "2026-12-01",
@@ -46,7 +47,7 @@
   "data_sources": [
     {
       "period_start": "2026-06-22",
-      "period_end": "2026-12-14",
+      "period_end": "2026-12-21",
       "kind": "financial_report_tool",
       "description": "報告自動化ツールの週次JSON（GitHub Actions成功Artifactを含む）"
     }
@@ -62,6 +63,10 @@
       "history": [
         {
           "rate": 1.875,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.875,
           "observed_on": "2026-12-14"
         },
         {
@@ -188,6 +193,10 @@
       "url": "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokkaido.html",
       "rate_type": "fixed_3y",
       "history": [
+        {
+          "rate": 1.35,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 1.35,
           "observed_on": "2026-12-14"
@@ -318,6 +327,10 @@
       "history": [
         {
           "rate": 2.35,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 2.35,
           "observed_on": "2026-12-14"
         },
         {
@@ -444,6 +457,10 @@
       "url": "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokkaido.html",
       "rate_type": "fixed_10y",
       "history": [
+        {
+          "rate": 2.75,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 2.75,
           "observed_on": "2026-12-14"
@@ -574,6 +591,10 @@
       "history": [
         {
           "rate": 1.0,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.0,
           "observed_on": "2026-12-14"
         },
         {
@@ -701,6 +722,10 @@
       "history": [
         {
           "rate": 1.91,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.91,
           "observed_on": "2026-12-14"
         },
         {
@@ -826,6 +851,10 @@
       "url": "https://www.hokkaidobank.co.jp/kinri/new_loan.html",
       "rate_type": "variable",
       "history": [
+        {
+          "rate": 2.075,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 2.075,
           "observed_on": "2026-12-14"
@@ -955,6 +984,10 @@
       "history": [
         {
           "rate": 1.35,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.35,
           "observed_on": "2026-12-14"
         },
         {
@@ -1082,6 +1115,10 @@
       "history": [
         {
           "rate": 2.35,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 2.35,
           "observed_on": "2026-12-14"
         },
         {
@@ -1207,6 +1244,10 @@
       "url": "https://www.hokkaidobank.co.jp/kinri/new_loan.html",
       "rate_type": "fixed_10y",
       "history": [
+        {
+          "rate": 2.75,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 2.75,
           "observed_on": "2026-12-14"
@@ -1336,6 +1377,10 @@
       "history": [
         {
           "rate": 1.0,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.0,
           "observed_on": "2026-12-14"
         },
         {
@@ -1463,6 +1508,10 @@
       "history": [
         {
           "rate": 1.91,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.91,
           "observed_on": "2026-12-14"
         },
         {
@@ -1588,6 +1637,10 @@
       "url": "https://www.hokuyobank.co.jp/person/loan/house/",
       "rate_type": "fixed_3y",
       "history": [
+        {
+          "rate": 1.35,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 1.35,
           "observed_on": "2026-12-14"
@@ -1718,6 +1771,10 @@
       "history": [
         {
           "rate": 2.35,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 2.35,
           "observed_on": "2026-12-14"
         },
         {
@@ -1844,6 +1901,10 @@
       "url": "https://www.hokuyobank.co.jp/person/loan/house/",
       "rate_type": "fixed_10y",
       "history": [
+        {
+          "rate": 2.75,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 2.75,
           "observed_on": "2026-12-14"
@@ -1974,6 +2035,10 @@
       "history": [
         {
           "rate": 1.0,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.0,
           "observed_on": "2026-12-14"
         },
         {
@@ -2102,6 +2167,10 @@
       "history": [
         {
           "rate": 1.91,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.91,
           "observed_on": "2026-12-14"
         },
         {
@@ -2230,6 +2299,10 @@
       "history": [
         {
           "rate": 2.32,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 2.32,
           "observed_on": "2026-12-14"
         },
         {
@@ -2358,6 +2431,10 @@
       "history": [
         {
           "rate": 1.775,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.775,
           "observed_on": "2026-12-14"
         },
         {
@@ -2483,6 +2560,10 @@
       "url": "https://www.shinkin.co.jp/obishin/rate/loan/",
       "rate_type": "fixed_3y",
       "history": [
+        {
+          "rate": 1.45,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 1.45,
           "observed_on": "2026-12-14"
@@ -2612,6 +2693,10 @@
       "history": [
         {
           "rate": 2.35,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 2.35,
           "observed_on": "2026-12-14"
         },
         {
@@ -2737,6 +2822,10 @@
       "url": "https://www.shinkin.co.jp/obishin/rate/loan/",
       "rate_type": "fixed_10y",
       "history": [
+        {
+          "rate": 2.7,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 2.7,
           "observed_on": "2026-12-14"
@@ -2866,6 +2955,10 @@
       "history": [
         {
           "rate": 3.575,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 3.575,
           "observed_on": "2026-12-14"
         },
         {
@@ -2991,6 +3084,10 @@
       "url": "https://www.shinkin.co.jp/kushiro/cont/k_kariru_RED.html",
       "rate_type": "fixed_3y",
       "history": [
+        {
+          "rate": 1.45,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 1.45,
           "observed_on": "2026-12-14"
@@ -3120,6 +3217,10 @@
       "history": [
         {
           "rate": 2.45,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 2.45,
           "observed_on": "2026-12-14"
         },
         {
@@ -3245,6 +3346,10 @@
       "url": "https://www.shinkin.co.jp/kushiro/cont/k_kariru_RED.html",
       "rate_type": "fixed_10y",
       "history": [
+        {
+          "rate": 2.85,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 2.85,
           "observed_on": "2026-12-14"
@@ -3374,6 +3479,10 @@
       "history": [
         {
           "rate": 1.75,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.75,
           "observed_on": "2026-12-14"
         },
         {
@@ -3499,6 +3608,10 @@
       "url": "https://www.shinkin.co.jp/kushiro/cont/CRYSTAL%20RED/",
       "rate_type": "fixed_3y",
       "history": [
+        {
+          "rate": 1.35,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 1.35,
           "observed_on": "2026-12-14"
@@ -3628,6 +3741,10 @@
       "history": [
         {
           "rate": 2.35,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 2.35,
           "observed_on": "2026-12-14"
         },
         {
@@ -3753,6 +3870,10 @@
       "url": "https://www.shinkin.co.jp/kushiro/cont/CRYSTAL%20RED/",
       "rate_type": "fixed_10y",
       "history": [
+        {
+          "rate": 2.75,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 2.75,
           "observed_on": "2026-12-14"
@@ -3882,6 +4003,10 @@
       "history": [
         {
           "rate": 1.1,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.1,
           "observed_on": "2026-12-14"
         },
         {
@@ -4009,6 +4134,10 @@
       "history": [
         {
           "rate": 2.0,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 2.0,
           "observed_on": "2026-12-14"
         },
         {
@@ -4134,6 +4263,10 @@
       "url": "https://www.shinkin.co.jp/kitami/borrow/ichiran.html#HIKISAGE_JYUTAKU",
       "rate_type": "fixed_10y",
       "history": [
+        {
+          "rate": 2.45,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 2.45,
           "observed_on": "2026-12-14"
@@ -4261,6 +4394,10 @@
       "url": "https://www.shinkin.co.jp/kitami/borrow/ichiran.html#HIKISAGE_JYUTAKU",
       "rate_type": "fixed_3y",
       "history": [
+        {
+          "rate": 0.9,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 0.9,
           "observed_on": "2026-12-14"
@@ -4391,6 +4528,10 @@
       "history": [
         {
           "rate": 1.8,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.8,
           "observed_on": "2026-12-14"
         },
         {
@@ -4517,6 +4658,10 @@
       "url": "https://www.shinkin.co.jp/kitami/borrow/ichiran.html#HIKISAGE_JYUTAKU",
       "rate_type": "fixed_10y",
       "history": [
+        {
+          "rate": 2.25,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 2.25,
           "observed_on": "2026-12-14"
@@ -4647,6 +4792,10 @@
       "history": [
         {
           "rate": 1.85,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.85,
           "observed_on": "2026-12-14"
         },
         {
@@ -4667,6 +4816,10 @@
       "history": [
         {
           "rate": 2.1,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 2.1,
           "observed_on": "2026-12-14"
         },
         {
@@ -4685,6 +4838,10 @@
       "url": "https://www.rokin-hokkaido.or.jp/site/company/rate-02.html",
       "rate_type": "variable",
       "history": [
+        {
+          "rate": 3.825,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 3.825,
           "observed_on": "2026-12-14"
@@ -4805,6 +4962,10 @@
       "url": "https://www.rokin-hokkaido.or.jp/site/company/rate-02.html",
       "rate_type": "fixed_3y",
       "history": [
+        {
+          "rate": 1.35,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 1.35,
           "observed_on": "2026-12-14"
@@ -4927,6 +5088,10 @@
       "history": [
         {
           "rate": 2.35,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 2.35,
           "observed_on": "2026-12-14"
         },
         {
@@ -5047,6 +5212,10 @@
       "history": [
         {
           "rate": 2.75,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 2.75,
           "observed_on": "2026-12-14"
         },
         {
@@ -5165,6 +5334,10 @@
       "url": "https://www.tokachishinkumi.com/customer/loan/rate-l.html",
       "rate_type": "fixed_3y",
       "history": [
+        {
+          "rate": 1.15,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 1.15,
           "observed_on": "2026-12-14"
@@ -5295,6 +5468,10 @@
       "history": [
         {
           "rate": 2.15,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 2.15,
           "observed_on": "2026-12-14"
         },
         {
@@ -5421,6 +5598,10 @@
       "url": "https://www.tokachishinkumi.com/customer/loan/rate-l.html",
       "rate_type": "fixed_10y",
       "history": [
+        {
+          "rate": 2.55,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 2.55,
           "observed_on": "2026-12-14"
@@ -5551,6 +5732,10 @@
       "history": [
         {
           "rate": 3.375,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 3.375,
           "observed_on": "2026-12-14"
         },
         {
@@ -5677,6 +5862,10 @@
       "url": "https://www.jaobihirokawanisi.or.jp/service/bank/rate/",
       "rate_type": "fixed_3y",
       "history": [
+        {
+          "rate": 0.9,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 0.9,
           "observed_on": "2026-12-14"
@@ -5807,6 +5996,10 @@
       "history": [
         {
           "rate": 1.57,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.57,
           "observed_on": "2026-12-14"
         },
         {
@@ -5933,6 +6126,10 @@
       "url": "https://www.jaobihirokawanisi.or.jp/service/bank/rate/",
       "rate_type": "fixed_10y",
       "history": [
+        {
+          "rate": 1.87,
+          "observed_on": "2026-12-21"
+        },
         {
           "rate": 1.87,
           "observed_on": "2026-12-14"
@@ -6063,6 +6260,10 @@
       "history": [
         {
           "rate": 1.15,
+          "observed_on": "2026-12-21"
+        },
+        {
+          "rate": 1.15,
           "observed_on": "2026-12-14"
         },
         {
@@ -6166,9 +6367,9 @@
       "guarantee_status": "conditional"
     }
   ],
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-21",
   "is_demo": false,
-  "last_feed_generated_at": "2026-12-14T07:06:46+09:00",
+  "last_feed_generated_at": "2026-12-21T07:07:13+09:00",
   "manual_lock": {
     "2026-12-07": "JA帯広かわにしの変動金利が11/16から読み取れず空欄だった。公式の金利一覧（令和8年10月1日現在）の変動金利 年3.375%で11/16〜12/7の5回を補完（本人指示）"
   }
