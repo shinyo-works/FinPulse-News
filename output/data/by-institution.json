@@ -6,6 +6,17 @@
       "url": "https://www.shinkin.co.jp/obishin/news/",
       "items": [
         {
+          "date": "2026-12-15",
+          "title": "「おびしん青空友の会」の会員資格拡大のお知らせ",
+          "url": "https://www.shinkin.co.jp/obishin/pdf/news/2026.12.15-aozoratomonokai-2027.04.15.pdf",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-21"
+          ]
+        },
+        {
           "date": "2026-12-07",
           "title": "Microsoft Edgeにて電子証明書取得アプリのダウンロード時に信頼性を確認するメッセージが表示された場合の対応について",
           "url": "https://www.shinkin.co.jp/obishin/pdf/news/2026.12.07-bankingchuui-muki.pdf",
@@ -13,6 +24,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07"
           ]
@@ -25,6 +37,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -39,6 +52,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -50,6 +64,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -66,6 +81,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -82,6 +98,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -98,6 +115,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -125,6 +143,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -655,6 +674,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -666,6 +686,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -677,6 +698,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -688,6 +710,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -699,6 +722,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -710,6 +734,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -721,6 +746,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         }
@@ -738,6 +764,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -749,6 +776,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -760,6 +788,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         }
@@ -777,6 +806,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -788,6 +818,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -799,6 +830,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -820,6 +852,50 @@
       "url": "https://www.hokkaidobank.co.jp/info/",
       "items": [
         {
+          "date": "2026-12-17",
+          "title": "「どうぎんアプリご利用規定」等の改定について",
+          "url": "https://www.hokkaidobank.co.jp/info/uploads/6d6fcdc280b413b1ef5f425ff050bcb7.pdf",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-21"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "title": "「運用マネープラン」キャンペーンの開始について",
+          "url": "https://www.hokkaidobank.co.jp/business/news/uploads/1782f7428fa0c762e9e08dc378c4dda7.pdf",
+          "star": true,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-21"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "title": "「どうぎんアプリ」に新機能搭載！「子ども口座開設機能」および「生命保険契約照会サービス」の提供開始について",
+          "url": "https://www.hokkaidobank.co.jp/business/news/uploads/8fde31ed2b092d1b73f9fbc16c97894c.pdf",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-21"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "title": "「がんばれレバンガ定期預金」キャンペーン第2弾の実施について",
+          "url": "https://www.hokkaidobank.co.jp/business/news/uploads/d1009152d7da731732bc88f28ed51b9b_2.pdf",
+          "star": true,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-21"
+          ]
+        },
+        {
           "date": "2026-12-09",
           "title": "「口座開設プラザ」の年末年始営業時間・休業日のお知らせ",
           "url": "https://www.hokkaidobank.co.jp/info/uploads/bb2a3f8717b4b0f2d96956152effee1c.pdf",
@@ -827,6 +903,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -838,6 +915,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -853,6 +931,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -871,6 +950,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -892,6 +972,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -935,6 +1016,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -956,6 +1038,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1200,6 +1283,39 @@
       "url": "https://www.hokuyobank.co.jp/announcement/",
       "items": [
         {
+          "date": "2026-12-17",
+          "title": "「ほくよう資産運用応援定期キャンペーン」の実施について",
+          "url": "https://www.hokuyobank.co.jp/announcement/pdf/20261217_077080.pdf",
+          "star": true,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-21"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "title": "2026年度バンコクTSUBASAアライアンス共催セミナー開催のお知らせ",
+          "url": "https://www.hokuyobank.co.jp/announcement/pdf/20261215_077069.pdf",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-21"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "title": "北洋ビジネスダイレクト（A方式）の月間基本手数料の改定について",
+          "url": "https://www.hokuyobank.co.jp/announcement/pdf/20261214_077074.pdf",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-21"
+          ]
+        },
+        {
           "date": "2026-12-04",
           "title": "投資信託・公共債「証券取引規定集」改訂のお知らせ",
           "url": "https://www.hokuyobank.co.jp/announcement/pdf/20261204_077031.pdf",
@@ -1207,6 +1323,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07"
           ]
@@ -1219,6 +1336,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1233,6 +1351,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1247,6 +1366,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1261,6 +1381,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1276,6 +1397,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1292,6 +1414,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1309,6 +1432,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1327,6 +1451,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1348,6 +1473,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1763,6 +1889,17 @@
       "source_note": "PR TIMES のプレスリリースのみ（銀行サイトのお知らせは自動取得できないため）",
       "items": [
         {
+          "date": "2026-12-14",
+          "title": "「シンプル・カンタン！始めトク？ 定期預金キャンペーン」を開始",
+          "url": "https://prtimes.jp/main/html/rd/p/000000025.000072026.html",
+          "star": true,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-21"
+          ]
+        },
+        {
           "date": "2026-11-13",
           "title": "貯蓄預金の口座申込件数が9倍超に増加！",
           "url": "https://prtimes.jp/main/html/rd/p/000000024.000072026.html",
@@ -1770,6 +1907,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -1781,6 +1919,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -1802,6 +1941,28 @@
       "url": "https://www.tokachishinkumi.com/info/",
       "items": [
         {
+          "date": "2026-12-18",
+          "title": "オリコ提携各種ローンWeb申込受付サービスの緊急メンテナンスについて【第三報】",
+          "url": "https://www.tokachishinkumi.com/info/info_orico_maintenance_20261218.html",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-21"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "title": "オリコ提携各種ローンWeb申込受付サービスの緊急メンテナンスについて【第二報】",
+          "url": "https://www.tokachishinkumi.com/info/info_orico_maintenance_20261215.html",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-21"
+          ]
+        },
+        {
           "date": "2026-12-11",
           "title": "オリコ提携各種ローンWeb申込受付サービスの緊急メンテナンスについて",
           "url": "https://www.tokachishinkumi.com/info/info_orico_maintenance_20261211.html",
@@ -1809,6 +1970,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -1820,6 +1982,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07"
           ]
@@ -1832,6 +1995,7 @@
           "fallback": false,
           "date_inferred": true,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1875,6 +2039,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1889,6 +2054,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1903,6 +2069,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1917,6 +2084,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -1972,6 +2140,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -2003,6 +2172,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -2023,6 +2193,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -2043,6 +2214,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -2063,6 +2235,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -2085,6 +2258,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -2108,6 +2282,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -2307,17 +2482,7 @@
             "2026-06-01",
             "2026-05-31",
             "2026-05-28",
-            "2026-05-25"
-          ]
-        },
-        {
-          "date": "2026-05-13",
-          "title": "未利用口座管理手数料の取り扱いについて",
-          "url": "https://www.shinyo.jp/common/pdf/miriyou_hagaki_2026.pdf",
-          "star": false,
-          "fallback": false,
-          "date_inferred": false,
-          "reports": [
+            "2026-05-25",
             "2026-05-17"
           ]
         },
@@ -2347,7 +2512,7 @@
           "date": "2026-04-03",
           "title": "創業70周年記念定期預金・定期積金「プレミアム70」の取扱開始について",
           "url": "https://www.tokachishinkumi.com/common/pdf/premium70.pdf",
-          "star": false,
+          "star": true,
           "fallback": false,
           "date_inferred": false,
           "reports": [
@@ -2355,17 +2520,7 @@
             "2026-06-22",
             "2026-06-15",
             "2026-06-08",
-            "2026-05-25"
-          ]
-        },
-        {
-          "date": "2026-04-03",
-          "title": "創業70周年記念定期預金・定期積金「プレミアム70」の取扱開始について",
-          "url": "https://www.shinyo.jp/common/pdf/premium70.pdf",
-          "star": true,
-          "fallback": false,
-          "date_inferred": false,
-          "reports": [
+            "2026-05-25",
             "2026-05-17"
           ]
         },
@@ -2513,6 +2668,17 @@
       "url": "https://www.ja-otofuke.jp/newslist/",
       "items": [
         {
+          "date": "2026-12-15",
+          "title": "電気設備工事に伴う臨時休業のお知らせ",
+          "url": "https://www.ja-otofuke.jp/2023/13291/",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-21"
+          ]
+        },
+        {
           "date": "2026-11-26",
           "title": "営業時間変更のお知らせ",
           "url": "https://www.ja-otofuke.jp/2023/13284/",
@@ -2520,6 +2686,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -2534,6 +2701,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -2551,6 +2719,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -2568,6 +2737,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -2586,6 +2756,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -2903,6 +3074,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07"
           ]
@@ -2927,6 +3099,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07"
           ]
@@ -2951,6 +3124,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -2977,6 +3151,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -3044,7 +3219,10 @@
             "2026-10-26",
             "2026-10-19",
             "2026-10-12",
-            "2026-10-05"
+            "2026-10-05",
+            "2026-09-28",
+            "2026-09-21",
+            "2026-09-14"
           ]
         },
         {
@@ -3062,7 +3240,10 @@
             "2026-10-26",
             "2026-10-19",
             "2026-10-12",
-            "2026-10-05"
+            "2026-10-05",
+            "2026-09-28",
+            "2026-09-21",
+            "2026-09-14"
           ]
         },
         {
@@ -3081,32 +3262,6 @@
             "2026-10-19",
             "2026-10-12",
             "2026-10-05"
-          ]
-        },
-        {
-          "date": "2026-08-31",
-          "title": "2026.08.31重要なお知らせ定額小為替証書の取扱終了について（お知らせ）",
-          "url": "https://www.ja-memuro.or.jp/cms/wp-content/uploads/2026/08/【ひな形】顧客通知文書（定額小為替証書の受付停止）.docx",
-          "star": false,
-          "fallback": false,
-          "date_inferred": false,
-          "reports": [
-            "2026-09-28",
-            "2026-09-21",
-            "2026-09-14"
-          ]
-        },
-        {
-          "date": "2026-08-31",
-          "title": "2026.08.31重要なお知らせ振替払出証書の取扱終了について（お知らせ)",
-          "url": "https://www.ja-memuro.or.jp/cms/wp-content/uploads/2026/08/【ひな形】顧客通知文書（振替払出証書の受付停止）.docx",
-          "star": false,
-          "fallback": false,
-          "date_inferred": false,
-          "reports": [
-            "2026-09-28",
-            "2026-09-21",
-            "2026-09-14"
           ]
         },
         {
@@ -3393,6 +3548,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01"
@@ -3406,6 +3562,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -3423,6 +3580,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -3440,6 +3598,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -3457,6 +3616,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -3474,6 +3634,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -3728,6 +3889,17 @@
       "url": "https://www.jaobihirokawanisi.or.jp/service/bank/",
       "items": [
         {
+          "date": "2026-12-14",
+          "title": "冬の定期貯金 金利上乗せキャンペーン",
+          "url": "https://www.jaobihirokawanisi.or.jp/wp/wp-content/uploads/2026/12/5d04904979e17114ef161af9e11e4da4.pdf",
+          "star": true,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-21"
+          ]
+        },
+        {
           "date": "2026-12-03",
           "title": "貯金金利の引き上げのご案内",
           "url": "https://www.jaobihirokawanisi.or.jp/wp/wp-content/uploads/2026/12/83dbcca1ff7211a583d9b3da3781a144.pdf",
@@ -3735,6 +3907,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14"
           ]
         },
@@ -3751,12 +3924,13 @@
         },
         {
           "date": "2026-10-01",
-          "title": "住宅ローン金利情報",
-          "url": "https://www.jaobihirokawanisi.or.jp/wp/wp-content/uploads/2026/10/ff90b0bf9741e7ab301bbee3a9f6f052.pdf",
+          "title": "教育ローン金利情報",
+          "url": "https://www.jaobihirokawanisi.or.jp/wp/wp-content/uploads/2026/10/c942bc5ea3f320f309c63ab2e18b92fc.pdf",
           "star": true,
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -3778,6 +3952,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
@@ -3793,12 +3968,13 @@
         },
         {
           "date": "2026-10-01",
-          "title": "教育ローン金利情報",
-          "url": "https://www.jaobihirokawanisi.or.jp/wp/wp-content/uploads/2026/10/c942bc5ea3f320f309c63ab2e18b92fc.pdf",
+          "title": "住宅ローン金利情報",
+          "url": "https://www.jaobihirokawanisi.or.jp/wp/wp-content/uploads/2026/10/ff90b0bf9741e7ab301bbee3a9f6f052.pdf",
           "star": true,
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-21",
             "2026-12-14",
             "2026-12-07",
             "2026-12-01",
