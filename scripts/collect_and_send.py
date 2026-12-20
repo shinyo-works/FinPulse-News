@@ -794,11 +794,17 @@ ABASHIRI_EXTRA_TAB_PATHS = ("../_news-1/history.html",)
 def scrape_abashiri_news(pages):
     """網走信用金庫のタブ別のお知らせ一覧（(html, url) の並び）から記事を抽出する。
     汎用抽出ではタブやメニューのリンク（「法人・事業主のお客さま」など）が日付なしの
-    記事として混ざった。"""
+    記事として混ざった。
+    一覧が必須なのは先頭（設定の url の「お知らせ」タブ）だけ。追加のタブ（「重要なお知らせ」）は
+    載せる記事が無いと一覧の要素ごと出ないことがあるため、一覧が無ければ警告して 0 件として扱う
+    （2026-12-20 のレビュー。追加のタブのせいでお知らせタブの記事まで捨てないため）。"""
     items = []
-    for html, url in pages:
+    for index, (html, url) in enumerate(pages):
         lists = BeautifulSoup(html, "html.parser").select("ul.news-list")
         if not lists:
+            if index > 0:
+                print(f"  警告: 網走信用金庫の追加のタブに一覧が見つからないため 0 件として扱います: {url}")
+                continue
             raise ExtractionError(f"網走信用金庫のお知らせ一覧が見つかりませんでした: {url}")
         for row in (li for news_list in lists for li in news_list.find_all("li", recursive=False)):
             date_element = row.select_one(".date")
@@ -1576,6 +1582,21 @@ def build_institution_index(
                 title = clean_report_title(item.get("title", ""))
                 url = item.get("url", "")
                 key = (title, url)
+                item_date = item.get("date", "")
+                if key not in items_by_key and item_date and not item.get("date_inferred"):
+                    # 同じ日付・同じ記事名で URL だけ違うものは同じ記事として 1 件にまとめる。
+                    # 網走信金は同じ記事を 2 つのタブに別の住所で載せ、週によって拾う住所が変わりうる
+                    # （2026-12-20 のレビュー）。日付が補完のものは日付が当てにならないので対象外。
+                    # 実データでも、十勝信組のドメイン移転・JAめむろの同じ通知の PDF と Word 版がまとまった。
+                    # レポートは新しい順に読むので、先に入った新しい回の URL が残る（移転後の住所を案内する）。
+                    for existing_key, existing in items_by_key.items():
+                        if (
+                            existing["title"] == title
+                            and existing["date"] == item_date
+                            and not existing["date_inferred"]
+                        ):
+                            key = existing_key
+                            break
                 if key not in items_by_key:
                     items_by_key[key] = {
                         "date": item.get("date", ""),
@@ -1587,7 +1608,6 @@ def build_institution_index(
                         "reports": [],
                     }
                 aggregate = items_by_key[key]
-                item_date = item.get("date", "")
                 if item_date and item_date > aggregate["date"]:
                     aggregate["date"] = item_date
                 aggregate["star"] = aggregate["star"] or bool(item.get("star"))
