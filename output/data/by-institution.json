@@ -6,6 +6,50 @@
       "url": "https://www.shinkin.co.jp/obishin/news/",
       "items": [
         {
+          "date": "2026-12-25",
+          "title": "創業110周年記念定期預金「とかちプレミアム110」募集終了のお知らせ",
+          "url": "https://www.shinkin.co.jp/obishin/pdf/news/2026.12.25-tokachipremium110_end-2027.1.29.pdf",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-28"
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "title": "【重要】WEBバンキングサービスおよびワンタイムパスワードアプリのセキュリティ強化に伴う、iOSバージョン引き上げに関する大切なお知らせ",
+          "url": "https://www.shinkin.co.jp/obishin/pdf/news/2026.12.25-bankingiOS-muki.pdf",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-28"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "title": "【重要】アプリのセキュリティ強化に伴う、iOSバージョン引き上げに関する大切なお知らせ",
+          "url": "https://www.shinkin.co.jp/obishin/pdf/important/2026.12.24-apliinfo-2027.03.31.pdf",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-28"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "title": "創業110周年記念定期積金「とかちスマイル110」（個人）募集終了のお知らせ",
+          "url": "https://www.shinkin.co.jp/obishin/pdf/news/2026.12.22-smile110end-2027.03.31.pdf",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-28"
+          ]
+        },
+        {
           "date": "2026-12-15",
           "title": "「おびしん青空友の会」の会員資格拡大のお知らせ",
           "url": "https://www.shinkin.co.jp/obishin/pdf/news/2026.12.15-aozoratomonokai-2027.04.15.pdf",
@@ -13,6 +57,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21"
           ]
         },
@@ -24,6 +69,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07"
@@ -37,6 +83,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -52,6 +99,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -64,6 +112,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -81,6 +130,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -98,6 +148,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -115,6 +166,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -143,6 +195,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -674,6 +727,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -686,6 +740,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -698,6 +753,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -710,6 +766,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -722,6 +779,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -734,6 +792,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -746,6 +805,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -764,6 +824,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -776,6 +837,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -788,6 +850,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -799,6 +862,17 @@
       "url": "https://www.shinkin.co.jp/abashiri/_news/history.html",
       "items": [
         {
+          "date": "2026-12-23",
+          "title": "Ｂａｎｋ Ｐａｙアプリの支払い機能終了のお知らせ",
+          "url": "https://www.shinkin.co.jp/abashiri/_news/contents/21394/Bank Pay oshirase.pdf",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-28"
+          ]
+        },
+        {
           "date": "2026-12-08",
           "title": "預金金利の引き上げについて",
           "url": "https://www.shinkin.co.jp/abashiri/_news/contents/21391/yokinkinri202612.8.pdf",
@@ -806,6 +880,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -818,6 +893,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -830,6 +906,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -852,6 +929,28 @@
       "url": "https://www.hokkaidobank.co.jp/info/",
       "items": [
         {
+          "date": "2026-12-24",
+          "title": "「つくろう！こども口座キャンペーン」「ためよう！こども定期キャンペーン」「こどもNISAスタート応援キャンペーン」 の実施について",
+          "url": "https://www.hokkaidobank.co.jp/business/news/uploads/877b329cd3667e9979b4b81427e14134.pdf",
+          "star": true,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-28"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "title": "円預金金利および短期プライムレートの改定のお知らせ",
+          "url": "https://www.hokkaidobank.co.jp/business/news/uploads/136a05d265f3792c074398e15c98ec62_2.pdf",
+          "star": true,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-28"
+          ]
+        },
+        {
           "date": "2026-12-17",
           "title": "「どうぎんアプリご利用規定」等の改定について",
           "url": "https://www.hokkaidobank.co.jp/info/uploads/6d6fcdc280b413b1ef5f425ff050bcb7.pdf",
@@ -859,6 +958,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21"
           ]
         },
@@ -870,6 +970,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21"
           ]
         },
@@ -881,6 +982,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21"
           ]
         },
@@ -892,6 +994,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21"
           ]
         },
@@ -903,6 +1006,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -915,6 +1019,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -931,6 +1036,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -950,6 +1056,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -972,6 +1079,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -1290,6 +1398,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21"
           ]
         },
@@ -1301,6 +1410,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21"
           ]
         },
@@ -1312,6 +1422,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21"
           ]
         },
@@ -1323,6 +1434,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07"
@@ -1336,6 +1448,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -1351,6 +1464,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -1366,6 +1480,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -1381,6 +1496,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -1397,6 +1513,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -1414,6 +1531,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -1432,6 +1550,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -1451,6 +1570,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -1473,6 +1593,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -1889,6 +2010,17 @@
       "source_note": "PR TIMES のプレスリリースのみ（銀行サイトのお知らせは自動取得できないため）",
       "items": [
         {
+          "date": "2026-12-21",
+          "title": "みずほ銀行、年末年始の口座開設ニーズに応える「総額1億円相当山分け！新規口座開設キャンペーン」実施！",
+          "url": "https://prtimes.jp/main/html/rd/p/000000026.000072026.html",
+          "star": true,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-28"
+          ]
+        },
+        {
           "date": "2026-12-14",
           "title": "「シンプル・カンタン！始めトク？ 定期預金キャンペーン」を開始",
           "url": "https://prtimes.jp/main/html/rd/p/000000025.000072026.html",
@@ -1896,6 +2028,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21"
           ]
         },
@@ -1907,6 +2040,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -1919,6 +2053,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -1941,6 +2076,17 @@
       "url": "https://www.tokachishinkumi.com/info/",
       "items": [
         {
+          "date": "2026-12-23",
+          "title": "オリコ提携各種ローンWeb申込受付サービスの緊急メンテナンスについて【第四報】",
+          "url": "https://www.tokachishinkumi.com/info/info_orico_maintenance_20261223.html",
+          "star": false,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-28"
+          ]
+        },
+        {
           "date": "2026-12-18",
           "title": "オリコ提携各種ローンWeb申込受付サービスの緊急メンテナンスについて【第三報】",
           "url": "https://www.tokachishinkumi.com/info/info_orico_maintenance_20261218.html",
@@ -1948,6 +2094,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21"
           ]
         },
@@ -1959,6 +2106,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21"
           ]
         },
@@ -1970,6 +2118,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -1982,6 +2131,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07"
@@ -1995,6 +2145,7 @@
           "fallback": false,
           "date_inferred": true,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -2039,6 +2190,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -2054,6 +2206,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -2069,6 +2222,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -2084,6 +2238,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -2140,6 +2295,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -2172,6 +2328,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -2193,6 +2350,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -2214,6 +2372,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -2675,6 +2834,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21"
           ]
         },
@@ -2686,6 +2846,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -2701,6 +2862,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -2719,6 +2881,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -2737,6 +2900,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -2756,6 +2920,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -3067,6 +3232,17 @@
       "url": "https://www.ja-memuro.or.jp/category/finance_info/",
       "items": [
         {
+          "date": "2026-12-25",
+          "title": "2026.12.25重要なお知らせ「ローン金利情報」を更新いたしましたNEW",
+          "url": "https://www.ja-memuro.or.jp/important/3680/",
+          "star": true,
+          "fallback": false,
+          "date_inferred": false,
+          "reports": [
+            "2026-12-28"
+          ]
+        },
+        {
           "date": "2026-11-27",
           "title": "2026.11.27重要なお知らせ貯金商品一覧「金利表」を更新しました",
           "url": "https://www.ja-memuro.or.jp/important/3653/",
@@ -3074,6 +3250,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07"
@@ -3099,6 +3276,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07"
@@ -3124,6 +3302,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -3151,6 +3330,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -3548,6 +3728,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -3562,6 +3743,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -3580,6 +3762,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -3598,6 +3781,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -3616,6 +3800,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -3634,6 +3819,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -3896,6 +4082,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21"
           ]
         },
@@ -3907,6 +4094,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14"
           ]
@@ -3930,6 +4118,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -3952,6 +4141,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
@@ -3974,6 +4164,7 @@
           "fallback": false,
           "date_inferred": false,
           "reports": [
+            "2026-12-28",
             "2026-12-21",
             "2026-12-14",
             "2026-12-07",
