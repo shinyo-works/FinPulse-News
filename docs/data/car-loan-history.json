@@ -9,6 +9,7 @@
     "fixed": "固定"
   },
   "observation_dates": [
+    "2026-12-28",
     "2026-12-21",
     "2026-12-14",
     "2026-12-07",
@@ -31,7 +32,7 @@
   "data_sources": [
     {
       "period_start": "",
-      "period_end": "2026-12-21",
+      "period_end": "2026-12-28",
       "kind": "financial_report_tool",
       "description": "報告自動化ツールの週次JSON（GitHub Actions実行のArtifactを含む）"
     }
@@ -50,6 +51,10 @@
       "history": [
         {
           "rate": 2.2,
+          "observed_on": "2026-12-28"
+        },
+        {
+          "rate": 2.2,
           "observed_on": "2026-12-21"
         },
         {
@@ -132,6 +137,10 @@
       "guarantee_status": "included",
       "guarantee_note": "オリコ・ジャックス保証になった場合は 年1.0% 上乗せ",
       "history": [
+        {
+          "rate": 3.325,
+          "observed_on": "2026-12-28"
+        },
         {
           "rate": 3.325,
           "observed_on": "2026-12-21"
@@ -218,6 +227,10 @@
       "history": [
         {
           "rate": 3.9,
+          "observed_on": "2026-12-28"
+        },
+        {
+          "rate": 3.9,
           "observed_on": "2026-12-21"
         },
         {
@@ -301,6 +314,10 @@
       "history": [
         {
           "rate": 3.45,
+          "observed_on": "2026-12-28"
+        },
+        {
+          "rate": 3.45,
           "observed_on": "2026-12-21"
         },
         {
@@ -382,6 +399,10 @@
       "rate_type": "fixed",
       "guarantee_status": "included",
       "history": [
+        {
+          "rate": 4.05,
+          "observed_on": "2026-12-28"
+        },
         {
           "rate": 4.05,
           "observed_on": "2026-12-21"
@@ -467,6 +488,10 @@
       "history": [
         {
           "rate": 3.05,
+          "observed_on": "2026-12-28"
+        },
+        {
+          "rate": 3.05,
           "observed_on": "2026-12-21"
         },
         {
@@ -548,6 +573,10 @@
       "rate_type": "variable",
       "guarantee_status": "included",
       "history": [
+        {
+          "rate": 3.35,
+          "observed_on": "2026-12-28"
+        },
         {
           "rate": 3.35,
           "observed_on": "2026-12-21"
@@ -633,6 +662,10 @@
       "history": [
         {
           "rate": 2.45,
+          "observed_on": "2026-12-28"
+        },
+        {
+          "rate": 2.45,
           "observed_on": "2026-12-21"
         },
         {
@@ -714,6 +747,10 @@
       "rate_type": "fixed",
       "guarantee_status": "included",
       "history": [
+        {
+          "rate": 2.28,
+          "observed_on": "2026-12-28"
+        },
         {
           "rate": 2.28,
           "observed_on": "2026-12-21"
@@ -799,6 +836,10 @@
       "history": [
         {
           "rate": 2.78,
+          "observed_on": "2026-12-28"
+        },
+        {
+          "rate": 2.78,
           "observed_on": "2026-12-21"
         },
         {
@@ -881,6 +922,10 @@
       "history": [
         {
           "rate": 2.1,
+          "observed_on": "2026-12-28"
+        },
+        {
+          "rate": 2.1,
           "observed_on": "2026-12-21"
         },
         {
@@ -902,6 +947,10 @@
       "url": "https://www.shinkin.co.jp/abashiri/_kinri/",
       "rate_type": "variable",
       "history": [
+        {
+          "rate": 2.45,
+          "observed_on": "2026-12-28"
+        },
         {
           "rate": 2.45,
           "observed_on": "2026-12-21"
@@ -927,6 +976,10 @@
       "history": [
         {
           "rate": 2.65,
+          "observed_on": "2026-12-28"
+        },
+        {
+          "rate": 2.65,
           "observed_on": "2026-12-21"
         },
         {
@@ -949,6 +1002,10 @@
       "rate_type": "variable",
       "guarantee_status": "included",
       "history": [
+        {
+          "rate": 3.35,
+          "observed_on": "2026-12-28"
+        },
         {
           "rate": 3.35,
           "observed_on": "2026-12-21"
@@ -1026,6 +1083,10 @@
       "history": [
         {
           "rate": 4.15,
+          "observed_on": "2026-12-28"
+        },
+        {
+          "rate": 4.15,
           "observed_on": "2026-12-21"
         },
         {
@@ -1099,6 +1160,10 @@
       "rate_type": "fixed",
       "guarantee_status": "included",
       "history": [
+        {
+          "rate": 1.95,
+          "observed_on": "2026-12-28"
+        },
         {
           "rate": 1.95,
           "observed_on": "2026-12-21"
@@ -1184,6 +1249,10 @@
       "history": [
         {
           "rate": 2.75,
+          "observed_on": "2026-12-28"
+        },
+        {
+          "rate": 2.75,
           "observed_on": "2026-12-21"
         },
         {
@@ -1265,6 +1334,10 @@
       "rate_type": "fixed",
       "guarantee_status": "included",
       "history": [
+        {
+          "rate": 4.0,
+          "observed_on": "2026-12-28"
+        },
         {
           "rate": 4.0,
           "observed_on": "2026-12-21"
@@ -1349,6 +1422,10 @@
       "history": [
         {
           "rate": 2.4,
+          "observed_on": "2026-12-28"
+        },
+        {
+          "rate": 2.4,
           "observed_on": "2026-12-21"
         },
         {
@@ -1391,6 +1468,10 @@
       "url": "https://www.hokuyobank.co.jp/person/loan/mycar/",
       "rate_type": "variable",
       "history": [
+        {
+          "rate": 3.05,
+          "observed_on": "2026-12-28"
+        },
         {
           "rate": 3.05,
           "observed_on": "2026-12-21"
@@ -1436,6 +1517,10 @@
       "history": [
         {
           "rate": 3.15,
+          "observed_on": "2026-12-28"
+        },
+        {
+          "rate": 3.15,
           "observed_on": "2026-12-21"
         },
         {
@@ -1477,6 +1562,10 @@
       "url": "https://www.tokachishinkumi.com/customer/loan/mycar_loan.html",
       "rate_type": "fixed",
       "history": [
+        {
+          "rate": 2.45,
+          "observed_on": "2026-12-28"
+        },
         {
           "rate": 2.45,
           "observed_on": "2026-12-21"
@@ -1522,6 +1611,10 @@
       "history": [
         {
           "rate": 2.95,
+          "observed_on": "2026-12-28"
+        },
+        {
+          "rate": 2.95,
           "observed_on": "2026-12-21"
         },
         {
@@ -1556,8 +1649,8 @@
       "guarantee_status": "included"
     }
   ],
-  "generated_at": "2026-12-21",
-  "last_feed_generated_at": "2026-12-21T07:07:13+09:00",
+  "generated_at": "2026-12-28",
+  "last_feed_generated_at": "2026-12-28T07:07:41+09:00",
   "manual_lock": {
     "2026-11-02": "北洋銀行が11/2朝にマイカーローン金利を改定し、週次の読み取りが旧金利の指示文のため保留された。公式ページの通常プラン最優遇（変動3.45%・固定4.05%）で補完（本人承認）"
   }
